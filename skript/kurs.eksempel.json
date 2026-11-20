@@ -1,0 +1,37 @@
+{
+  "kode": "TMA4400",
+  "navn": "Matematikk 1",
+  "sprak": "nb",
+  "rot": "~/Skole/H26/Matte 1",
+  "levering": "~/Skole/H26/Matte 1/Øvingssett",
+  "eksamen": {"dato": "2026-12-01", "varighet_t": 4, "hjelpemidler": "D", "formelark": false},
+  "temaer": {
+    "T01": "Lineære likningssystemer",
+    "T02": "Matriser, LU og determinanter"
+  },
+  "blinde": ["tma4400_2026k*", "Eksamen/Prøveeksamen 2026/*"],
+  "blinde_beskrivelse": ["Kontinuasjonseksamen august 2026 og prøveeksamen 2026 er holdt helt utenfor: ta dem på tid til slutt."],
+  "forbudte_ref": ["TMA4400_prove2025:*"],
+  "bare_temasett_ref": [],
+  "duplikater": [["Plenum01:3", "TMA4110_2025k:3"]],
+  "temasett": {"min": 7, "maks": 16},
+  "proveeksamen": {
+    "antall": 4,
+    "min_minutter": 190,
+    "maks_minutter": 235,
+    "maks_per_kilde": 1,
+    "tillat_gjenbruk": false,
+    "deler": [
+      {"navn": "Del 1 – Flervalg", "type": "flervalg", "antall": 5, "poeng": 4, "nr": "1."},
+      {"navn": "Del 2 – Langsvar", "type": "langsvar", "antall": 8, "poeng": 10, "nr": "2."}
+    ]
+  },
+  "forklaring": "Relevans: ★★★ går igjen på eksamen · ★★☆ sannsynlig/nyttig · ★☆☆ sjeldnere. «Egenlaget» = laget for å dekke tema uten eksamensoppgaver (kontrollregnet).",
+  "plan": [["16.11", "T01–T02 + Sett01–02"], ["30.11", "Blind eksamen på tid"]],
+  "oversikt": {
+    "om": "Eksamensøving bygd av gamle eksamensoppgaver, sortert etter tema og merket etter hvor ofte temaet kommer.",
+    "bruk": ["Les teoriheftet for temaet.", "Regn temasettet uten løsningsforslag.", "Ta prøveeksamenene på tid."],
+    "kvalitet": ["Alle tall i heftene og i egenlagde oppgaver er kontrollregnet med skript.", "Alt er lest av en uavhengig kontrollagent."],
+    "merknader": []
+  }
+}

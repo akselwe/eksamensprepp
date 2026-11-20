@@ -1,0 +1,1 @@
+{"title": "LU-faktorisering, løsning av Ax = b og determinant", "topic": "T02", "type": "langsvar", "stars": 3, "difficulty": 2, "est_minutes": 20, "kilde": "Egenlaget", "skills": ["LU-faktorisering uten radbytter", "foroverinnsetting Ly = b", "bakoverinnsetting Ux = y", "det(A) fra U", "det(cA) = cⁿ det(A) og det(A⁻¹) = 1/det(A)"], "verified": true}
