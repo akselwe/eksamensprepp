@@ -36,6 +36,12 @@ svaret også når det går mot anbefalingen.
 6. **Levering:** hvilken mappe? Skal noe deles (e-post, GitHub privat/offentlig) etterpå?
 7. **Mål og nivå:** målkarakter, hva som er vanskelig, dager igjen (styrer planen i oversikten).
 
+**Mangler kursmappen, eller er den tynn** (få eksamener, ingen LF): be brukeren lage én mappe for faget og laste ned
+alt fra emnesiden, med undermapper for eksamen, forelesninger og øvinger. Tips om Claude in Chrome
+(claude.ai/chrome): brukeren logger inn på Blackboard selv, og ber Claude i nettleseren laste ned alle PDF-er og liste
+hva den fant. Har du selv Chrome-verktøyene (`mcp__claude-in-chrome__*`), kan du tilby å gjøre det, men aldri logg
+inn for brukeren. Nevn også at emnets offentlige side ofte har eldre eksamener. Bygg ikke før gamle eksamener med LF finnes.
+
 Vis så en kort plan med akseptkriterier og vent på ja før den lange jobben. Den bruker mange agenter (omtrent
 15–30) og tar 1–2 timer: si det.
 

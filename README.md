@@ -40,14 +40,24 @@ mv ~/.claude/skills/eksamensprepp-main ~/.claude/skills/eksamensprepp
 ```
 Får du «No such file», har zip-fila et annet navn: se i Nedlastinger hva den heter, og bytt ut navnet i kommandoen.
 
-### 5. Samle fagets filer i én mappe
-Lag en mappe for faget og legg inn det du har:
-- gamle eksamener og løsningsforslag (viktigst)
+### 5. Samle alle fagets filer i én mappe
+Lag en mappe for faget (f.eks. `Skole/Matte 1`) og last ned **alt** som finnes i faget:
+- gamle eksamener og løsningsforslag (viktigst, så langt tilbake som mulig)
 - forelesningsnotater eller lysbilder
-- øvinger
-- formelark og pensumliste, hvis det finnes
+- øvinger og løsningsforslag til dem
+- formelark, pensumliste og eventuelle prøveeksamener
 
-Jo mer du legger inn, jo bedre treffer opplegget.
+Bruk gjerne undermapper (`Eksamen/`, `Forelesninger/`, `Øvinger/`). Jo mer du legger inn, jo bedre treffer opplegget.
+
+**Tips: la Claude laste ned for deg.** Det er mye klikking å hente alt fra Blackboard/emnesiden manuelt.
+Installer [Claude in Chrome](https://claude.ai/chrome) (utvidelse til Chrome), logg inn på Blackboard selv, og skriv
+til Claude i Chrome-panelet:
+```
+Gå gjennom emnesiden til <fagkode> og last ned alle PDF-er (eksamener, LF, forelesninger, øvinger).
+Lag en liste over alt du fant, så jeg kan se om noe mangler.
+```
+Flytt så filene fra Nedlastinger inn i fagmappen. Emnets offentlige nettside (f.eks. wiki.math.ntnu.no) har ofte
+eldre eksamener som ikke ligger på Blackboard.
 
 ### 6. Start Claude i mappen
 Skriv `cd ` (med mellomrom etter) i Terminal, dra fagmappen fra Finder inn i Terminal-vinduet, og trykk Enter. Skriv så:
